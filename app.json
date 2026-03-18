@@ -34,6 +34,19 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "9046c365-8a69-4d2d-8492-ceb06862d97f"
+      }
+    },
+    "owner": "matheuspablo",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/9046c365-8a69-4d2d-8492-ceb06862d97f"
     }
   }
 }
